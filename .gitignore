@@ -1,0 +1,11 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+*.md
+/maquette.png
+*.local
+*.log
+.DS_Store
+Thumbs.db

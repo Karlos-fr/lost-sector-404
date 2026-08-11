@@ -1,0 +1,86 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+  color: #e8f8ff;
+  background: #000410;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --color-background: #000410;
+  --color-background-deep: #000108;
+  --color-interface: #35ddf8;
+  --color-electric-blue: #2888f8;
+  --color-text: #e8f8ff;
+  --color-text-muted: #90b0e8;
+  --color-glitch: #ff58d0;
+  --color-home: #50f79a;
+  --color-lamp: #ff9a38;
+  --color-collectible: #ffd34a;
+  --color-heart: #ff5e68;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-background);
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+.foundation {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  place-content: center;
+  justify-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.foundation__eyebrow {
+  color: var(--color-interface);
+  letter-spacing: 0.18em;
+}
+
+.foundation h1 {
+  margin-block: 8px;
+}
+
+.foundation p {
+  color: var(--color-text-muted);
+}
+
+#game {
+  display: block;
+  width: min(832px, calc(100vw - 48px));
+  height: auto;
+  margin-top: 24px;
+  border: 1px solid var(--color-electric-blue);
+  background: var(--color-background-deep);
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 767px) {
+  .foundation {
+    padding-inline: 12px;
+  }
+
+  #game {
+    width: calc(100vw - 24px);
+  }
+}
